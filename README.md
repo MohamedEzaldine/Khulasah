@@ -1,74 +1,91 @@
-# Khulasah — خلاصة 📄🎙️➡️💻
+<p align="center">
+  <img src="assets/hero.png" alt="Khulasah — turn PDFs, audio and video into clean Markdown, locally" width="100%">
+</p>
 
-**A free Windows app that turns PDFs, audio and video into clean Markdown — then, if you want, a summary and a cheat sheet. Everything runs locally on your PC. Nothing is uploaded.**
+<h1 align="center">Khulasah · خلاصة</h1>
 
-تطبيق مجاني لويندوز بيحوّل ملفات PDF والصوت والفيديو إلى Markdown نضيف — وبعدين (لو حبيت) ملخّص وCheat Sheet. **كله بيشتغل محلي على جهازك، ومن غير ما أي حاجة تطلع على النت.**
+<p align="center">
+  <b>A free, 100% local Windows app that turns PDFs, audio and video into clean Markdown —<br>then, if you want, a summary and a cheat sheet. Nothing is uploaded.</b>
+</p>
+
+<p align="center">
+  تطبيق مجاني لويندوز بيشتغل محلي بالكامل، بيحوّل ملفات PDF والصوت والفيديو إلى Markdown نضيف،<br>
+  وبعدين (لو حبيت) ملخّص وCheat Sheet — كله على جهازك، ومن غير ما أي حاجة تطلع على النت.
+</p>
+
+<p align="center">
+  <img alt="Platform" src="https://img.shields.io/badge/Windows-10%20%7C%2011-4c6ef5?style=for-the-badge&logo=windows">
+  <img alt="Price" src="https://img.shields.io/badge/Price-Free-16a06e?style=for-the-badge">
+  <img alt="Privacy" src="https://img.shields.io/badge/100%25-Local%20%26%20Private-9775fa?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>⬇️  Download Khulasah_Setup.exe</b></a>
+</p>
 
 ---
 
-## 📥 Download / التحميل
+## ✨ Features · المزايا
 
-**[⬇️ Download the latest installer (Khulasah_Setup.exe)](../../releases/latest)**
+<p align="center">
+  <img src="assets/features.png" alt="Khulasah features" width="100%">
+</p>
 
-Open the link, scroll to **Assets**, and click `Khulasah_Setup.exe`.
+| | Feature | التفاصيل |
+|---|---|---|
+| 📄 | **PDF → Markdown** | Papers & reports with equations, tables and headings preserved. Fast / Smart / Quality engines. تحويل الأبحاث مع الحفاظ على المعادلات والجداول. |
+| 🎙️ | **Audio transcription** | NotebookLM overviews & voice notes in Egyptian Arabic + English, with timestamps. تفريغ الصوت بالمصري المخلوط بالإنجليزي. |
+| 🎬 | **Video meetings** | Recorded meetings transcribed — audio extracted inside the app, **no ffmpeg install needed**. تفريغ الاجتماعات من غير أي برنامج خارجي. |
+| 🧾 | **Summary + cheat sheet** | Any converted file → a structured summary and a compact cheat sheet (local AI). ملخّص وCheat Sheet محلي. |
+| 🌐 | **Arabic / English UI** | Switch the whole interface (including right-to-left) any time. واجهة بلغتين مع دعم RTL. |
+| 🔒 | **100% local & private** | Nothing is uploaded. No cloud, no API cost. محلي بالكامل، من غير أي تكلفة. |
+
+---
+
+## 🖼️ The app · شكل التطبيق
+
+<p align="center">
+  <img src="assets/screenshot-home.png" alt="Khulasah main screen" width="340">
+</p>
+
+---
+
+## 📥 Install · التثبيت
+
+1. Download **`Khulasah_Setup.exe`** from the [Releases page](../../releases/latest) (under **Assets**).
+2. Run it. Windows SmartScreen may warn (unsigned app) → **More info** → **Run anyway**.
+3. During setup the AI models download once (needs internet). After that the app works **offline**.
 
 | | |
 |---|---|
-| OS | Windows 10 or 11, 64-bit |
-| Internet | needed **once** during install, to download the AI models |
+| OS | Windows 10 / 11, 64-bit |
+| Internet | needed **once** during install (to download the AI models) |
 | Python | **not needed** — everything is bundled |
 
----
-
-## ✨ What it does / بيعمل إيه
-
-| Input / المدخل | Output / الناتج |
-|---|---|
-| **PDF** papers & reports | Markdown with equations, tables, headings |
-| **Audio** (NotebookLM overviews, voice notes) | Transcript with timestamps — Egyptian Arabic + English |
-| **Video** meetings | Transcript (audio extracted automatically) |
-| any converted file | **Summary** + **Cheat sheet** (local AI) |
-
-- 🌐 **Bilingual interface** — Arabic / English, switch any time.
-- 🔒 **Fully local** — no file or text ever leaves your computer.
-- 💸 **Free** — no subscription, no API cost.
-
----
-
-## 🛠️ Install, step by step / التثبيت خطوة بخطوة
-
-1. **Download** `Khulasah_Setup.exe` from the [Releases page](../../releases/latest).
-2. **Run it.** Windows may show a blue *"Windows protected your PC"* warning (see below).
-3. **Wait while the AI models download** during setup — a one-time step that needs internet.
-4. Click **Finish** to launch Khulasah.
+> 🧠 **For summaries & cheat sheets**, install the free [Ollama](https://ollama.com) app and pull a model:
+> `ollama pull qwen2.5:7b`. Transcription and PDF conversion work without it.
 
 ---
 
 ## 🛡️ "Windows protected your PC" (SmartScreen)
 
-When you run the installer you may see:
+This appears because the app is new and not code-signed (signing needs a paid yearly certificate) — **not** because the file is harmful. Click **More info → Run anyway**. Download **only** from this repository's [Releases page](../../releases/latest).
 
-> **Windows protected your PC** — Microsoft Defender SmartScreen prevented an unrecognised app from starting. Publisher: **Unknown publisher**
-
-**To continue:** click **More info**, then **Run anyway**.
-
-This does **not** mean the file is harmful. SmartScreen shows this for any program that is not code-signed (signing costs a yearly certificate) and is new / rarely downloaded. Many legitimate free tools show the same warning.
-
-To be sure you have the genuine file, download **only** from this repository's [Releases page](../../releases/latest).
+ده تحذير طبيعي لأن التطبيق جديد ومش موقّع — مش معناه إنه مضر. دوس **More info** بعدين **Run anyway**.
 
 ---
 
-## 🩺 Troubleshooting / حل المشاكل
+## 🩺 Troubleshooting · حل المشاكل
 
-| Problem | What to do |
+| Problem | Fix |
 |---|---|
-| Installer seems frozen at the end | It is downloading the AI models — wait, it can take several minutes |
-| Transcription is slow | In Settings, pick a smaller speech model (medium / small) |
-| Summary says "Ollama not running" | Install [Ollama](https://ollama.com), then it works |
+| Installer seems frozen at the end | It's downloading the AI models — wait, it can take a few minutes |
+| Transcription is slow | In **Settings**, pick a smaller speech model (`medium` / `small`) |
+| Summary says "Ollama not running" | Install [Ollama](https://ollama.com), then try again |
 | App log | `%APPDATA%\Khulasah\khulasah.log` |
 
 **Uninstall:** *Settings → Apps → Installed apps → Khulasah → Uninstall.* Your converted Markdown files are not touched.
 
 ---
 
-**Developed by Mohamed Ezaldine**
+<p align="center"><b>Developed by Mohamed Ezaldine</b></p>
